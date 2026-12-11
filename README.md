@@ -26,10 +26,13 @@ Android Studio and Visual Studio Code
 ## Installation
 1. Clone this repository:
    git clone https://github.com/Magesh67/PocketPlan.git
+
 2.Open the project folder:
    cd PocketPlan
+
 3.Install dependencies:
   flutter pub get
+
 4.Run the application:
   flutter run
 
