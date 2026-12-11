@@ -23,18 +23,6 @@ Flutter SDK
 Dart SDK
 Android Studio and Visual Studio Code
 
-## Screenshots
-
-## Home Screen
-![Home](Home_Screen.png.jpg)
-
-## ADD Task Screen
-![Add Task](AddTaskScreen.png.jpg)
-
-## Task Management
-![Task Management](TaskManagement.png.jpg)
-
-
 ## Installation
 1. Clone this repository:
    git clone https://github.com/Magesh67/PocketPlan.git
