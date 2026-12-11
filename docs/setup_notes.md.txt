@@ -1,0 +1,42 @@
+PocketPlan - Setup Notes
+
+1. Project Overview
+ PocketPlan is a Flutter-based study planner application developed as part of the CareerSwami Mobile App Development Internship.
+
+2. Development Environment
+ IDE: Visual Studio Code
+ Framework: Flutter
+ Programming language: Dart
+ State Management: Provider
+ Local Database: Hive
+ Platform: Android
+
+3. Software Versions 
+ Flutter SDK: Flutter 3.41.2
+ Dart SDK:  Dart 3.11.0
+ Android SDK: 36.6.11.0
+
+4. Project Installation
+
+ 1.Clone the Repository
+   git clone htpps://github.com/Magesh67/PocketPlan.git
+ 
+ 2.Open the Project
+   cd pocket_plan
+
+ 3.Install dependencies
+      flutter pub get
+ 4. Run the Application
+      flutter run
+ 5. Build Android APK
+      flutter build apk --release
+
+ APK output:
+  build/app/outputs/flutter-apk/app--release.apk
+
+6. Storage
+  PocketPlan uses Hive Local storage to save the tasks on the device and restores them when the application is reopened.
+
+7. Repository
+  GitHub: htpps://github.com/Magesh67/PocketPlan.git
+
