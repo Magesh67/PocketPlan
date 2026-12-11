@@ -6,3 +6,32 @@ PocketPlan is a mobile study planner developed using Flutter. It allows students
 The application uses Hive for local storage, ensuring that tasks remain available even after the app is closed or force-stopped.
 
 ## Features
+Add tasks
+Mark tasks as completed
+Delete tasks
+Edit tasks
+Store data locally using Hive
+
+## Technologies Used
+Flutter
+Dart
+Hive
+Provider
+## Getting Started
+Prerequisites
+Flutter SDK
+Dart SDK
+Android Studio and Visual Studio Code
+
+## Installation
+1. Clone this repository:
+   git clone https://github.com/Magesh67/PocketPlan.git
+2.Open the project folder:
+   cd PocketPlan
+3.Install dependencies:
+  flutter pub get
+4.Run the application:
+  flutter run
+
+## Project Purpose
+This project was developed as part of the CareerSwami Mobile App Development(Flutter/Android) internship program
