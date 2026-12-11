@@ -23,6 +23,11 @@ Flutter SDK
 Dart SDK
 Android Studio and Visual Studio Code
 
+## Screenshots
+## Home Screen
+![Home]Home Screen.png.png
+
+
 ## Installation
 1. Clone this repository:
    git clone https://github.com/Magesh67/PocketPlan.git
