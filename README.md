@@ -26,7 +26,11 @@ Android Studio and Visual Studio Code
 ## App Screenshots
 
 ## Home Screen
-![Home Screen](Home_Screen.png.jpg)
+![Home Screen](Home_Screen%20.png.jpg)
+## Add Task Screen
+![Add Task](Add_Task_Screen%20.png.jpg)
+## Task Management
+![Task Management](Task_Management%20.png.jpg)
 
 ## Installation
 1. Clone this repository:
