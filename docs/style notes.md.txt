@@ -1,0 +1,59 @@
+# PocketPlan – Reusable Style Notes
+
+## 1. Design Overview
+
+PocketPlan uses a simple, clean and user-friendly interface with a green and white colour theme.
+
+The design focuses on readability, easy navigation and a consistent appearance across screens.
+
+## 2. Colour Theme
+
+- Primary Colour: Green
+- Background Colour: White
+- Card Background: Light theme surface
+- Text Colour: Dark
+- Secondary Text: Grey
+
+## 3. Typography
+
+- Clear and readable text.
+- Consistent heading styles.
+- Proper text spacing.
+- Responsive text layout.
+
+## 4. Spacing and Layout
+
+- Consistent padding around screen content.
+- Proper spacing between task cards.
+- Rounded corners for cards and buttons.
+- Responsive layout for mobile and larger screens.
+
+## 5. Reusable Components
+
+| Component | Purpose |
+|---|---|
+| App Theme | Maintains consistent colours and styles |
+| Task Card | Displays individual study tasks |
+| Progress Card | Displays task completion progress |
+| Subject Filter | Filters tasks by subject |
+| Floating Action Button | Opens the Add Task screen |
+
+## 6. File Locations
+
+- `lib/theme/app_theme.dart` – Application theme.
+- `lib/screens/home_screen.dart` – Home screen interface.
+- `lib/screens/add_task_screen.dart` – Add task interface.
+- `lib/screens/edit_task_screen.dart` – Edit task interface.
+- `lib/widgets/` – Reusable UI components.
+
+## 7. Responsive Design
+
+The application was tested on an Android device and in Microsoft Edge.
+
+The layout was also checked with increased system font size to ensure that text and buttons remain readable.
+
+---
+
+**Project:** PocketPlan  
+**Framework:** Flutter  
+**Language:** Dart
