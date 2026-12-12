@@ -38,5 +38,5 @@ PocketPlan - Setup Notes
   PocketPlan uses Hive Local storage to save the tasks on the device and restores them when the application is reopened.
 
 7. Repository
-  GitHub: htpps://github.com/Magesh67/PocketPlan.git
+  GitHub: https://github.com/Magesh67/PocketPlan.git
 
