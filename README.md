@@ -26,7 +26,7 @@ Android Studio and Visual Studio Code
 ## App Screenshots
 
 ## Home Screen
-![Home Screen](HomeScreen.png.png)
+![Home Screen](Home_Screen.png.jpg)
 
 ## Installation
 1. Clone this repository:
